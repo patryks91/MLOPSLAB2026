@@ -1,0 +1,14 @@
+ECS clusters
+[]
+Load balancers
+[]
+Active NAT gateways
+[]
+Elastic IPs
+[]
+ECR repositories
+[]
+S3 buckets for the lab
+[]
+CloudWatch log groups for the lab
+[]
